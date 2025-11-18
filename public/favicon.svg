@@ -1,0 +1,41 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="shield-bg" x1="72" y1="32" x2="184" y2="224" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#25D98E"/>
+      <stop offset="1" stop-color="#1380FF"/>
+    </linearGradient>
+    <linearGradient id="shield-frame" x1="50" y1="20" x2="206" y2="236" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD678"/>
+      <stop offset="1" stop-color="#E48C12"/>
+    </linearGradient>
+    <radialGradient id="coin-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(128 128) scale(46)">
+      <stop stop-color="#FFE59D"/>
+      <stop offset="1" stop-color="#F2B93E"/>
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" rx="64" fill="url(#shield-frame)"/>
+  <path
+    d="M128 222c-45.5-22.4-86-44.6-86-116V70l86-36 86 36v36c0 71.4-40.5 93.6-86 116Z"
+    fill="#031633"
+    stroke="#FBE7A1"
+    stroke-width="6"
+  />
+  <path
+    d="M128 211c-39.6-19-75-37.8-75-100V84l75-32 75 32v27c0 62.2-35.4 81-75 100Z"
+    fill="url(#shield-bg)"
+  />
+  <circle cx="128" cy="128" r="44" fill="url(#coin-glow)" stroke="#FFF4C6" stroke-width="6"/>
+  <path
+    d="M128 112c6.4 0 11.6 4.1 11.6 10.4 0 8.5-9.1 9.7-9.1 13.8v0.5h-8.2l-0.1-0.6c0-7.9 8.8-9 8.8-13.7 0-1.9-1.5-3.2-3.5-3.2-2 0-3.6 1-4.9 2.5l-6.2-5.3c2.5-3.3 6.8-4.4 11.6-4.4Z"
+    fill="#C07A16"
+    stroke="#7A4E0F"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+  <path d="M128 168v-16" stroke="#FFF4C6" stroke-width="8" stroke-linecap="round"/>
+  <path d="m128 82 14 32h-28l14-32Z" fill="#7FF0FF"/>
+  <path d="m174 128-32 14v-28l32 14Z" fill="#7FF0FF"/>
+  <path d="m82 128 32 14v-28l-32 14Z" fill="#7FF0FF"/>
+  <path d="m128 174-14-32h28l-14 32Z" fill="#7FF0FF"/>
+</svg>
+

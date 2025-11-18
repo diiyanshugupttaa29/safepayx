@@ -1,0 +1,6 @@
+<svg width='140' height='48' viewBox='0 0 140 48' fill='none' xmlns='http://www.w3.org/2000/svg'>
+  <rect width='140' height='48' rx='16' fill='#FDF4FF'/>
+  <path d='M20 30L32 16L44 30' stroke='#A855F7' stroke-width='3' stroke-linecap='round'/>
+  <circle cx='32' cy='16' r='4' fill='#D946EF'/>
+  <text x='52' y='30' fill='#0F172A' font-family='Space Grotesk, Inter, "Segoe UI", sans-serif' font-size='18' font-weight='600'>Vertex</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg width='140' height='48' viewBox='0 0 140 48' fill='none' xmlns='http://www.w3.org/2000/svg'>
+  <rect width='140' height='48' rx='16' fill='#F0FFF4'/>
+  <rect x='18' y='16' width='12' height='16' rx='4' fill='#22C55E'/>
+  <rect x='34' y='12' width='12' height='20' rx='4' fill='#16A34A'/>
+  <rect x='50' y='18' width='12' height='14' rx='4' fill='#4ADE80'/>
+  <text x='70' y='30' fill='#0F172A' font-family='Space Grotesk, Inter, "Segoe UI", sans-serif' font-size='18' font-weight='600'>Quant</text>
+</svg>

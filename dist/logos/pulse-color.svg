@@ -1,0 +1,5 @@
+<svg width='140' height='48' viewBox='0 0 140 48' fill='none' xmlns='http://www.w3.org/2000/svg'>
+  <rect width='140' height='48' rx='16' fill='#FFF7ED'/>
+  <path d='M16 26H24L28 20L32 30L36 22L40 26H48' stroke='#F97316' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/>
+  <text x='52' y='30' fill='#0F172A' font-family='Space Grotesk, Inter, "Segoe UI", sans-serif' font-size='18' font-weight='600'>Pulse</text>
+</svg>

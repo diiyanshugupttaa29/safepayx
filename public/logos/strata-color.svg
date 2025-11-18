@@ -1,0 +1,7 @@
+<svg width='140' height='48' viewBox='0 0 140 48' fill='none' xmlns='http://www.w3.org/2000/svg'>
+  <rect width='140' height='48' rx='16' fill='#FDF2F8'/>
+  <rect x='20' y='16' width='28' height='16' rx='4' fill='#F472B6'/>
+  <rect x='24' y='12' width='20' height='4' rx='2' fill='#EC4899'/>
+  <rect x='24' y='34' width='20' height='4' rx='2' fill='#FB7185'/>
+  <text x='60' y='30' fill='#0F172A' font-family='Space Grotesk, Inter, "Segoe UI", sans-serif' font-size='18' font-weight='600'>Strata</text>
+</svg>
